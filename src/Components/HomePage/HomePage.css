@@ -1,12 +1,11 @@
 .homePage {
   min-height: 100vh;
-  background-color: #001233; /* Fond sombre */
+  background-color: #001233;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-
 .featuredProductsSection {
- max-width: 1280px;
+  max-width: 1280px;
   margin: 0 auto;
   padding: 60px 20px;
   display: flex;
@@ -21,13 +20,12 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  color: #00D1FF; /* Bleu cyan */
+  color: #00D1FF;
 }
 
 .sectionEmoji {
   font-size: 2rem;
 }
-
 
 .productsGrid {
   display: grid;
@@ -40,7 +38,7 @@
 }
 
 .productCard {
-  background: #001F3F; /* Variante sombre */
+  background: #001F3F;
   border-radius: 15px;
   overflow: hidden;
   box-shadow: 0 4px 6px rgba(0,0,0,0.1);
@@ -73,8 +71,8 @@
   position: absolute;
   top: 15px;
   left: 15px;
-  background: #00FF85; /* Vert accent */
-  color: #001233; /* Sombre */
+  background: #00FF85;
+  color: #001233;
   padding: 8px 15px;
   border-radius: 20px;
   font-size: 0.85rem;
@@ -89,7 +87,7 @@
   font-size: 1.2rem;
   font-weight: 600;
   margin-bottom: 10px;
-  color: #00D1FF; /* Bleu cyan */
+  color: #00D1FF;
 }
 
 .productRating {
@@ -125,7 +123,6 @@
   color: #00D1FF; 
 }
 
-
 .addToCart {
   background: #00D1FF; 
   color: #001233; 
@@ -144,7 +141,7 @@
 .catalogueBtnWrapper {
   display: flex;
   justify-content: center;
-  margin-top:40px;
+  margin-top: 40px;
 }
 
 .btn {
@@ -160,4 +157,164 @@
 
 .btn:hover {
   background-color: #24e87c; 
+}
+
+/* ===================================
+   RESPONSIVE POUR IPHONE 13 PRO MAX
+   Résolution: 428px x 926px
+   =================================== */
+
+/* iPhone 13 Pro Max et appareils similaires */
+@media screen and (max-width: 428px) {
+  
+  .featuredProductsSection {
+    padding: 40px 15px;
+  }
+
+  .sectionTitle {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    gap: 8px;
+  }
+
+  .sectionEmoji {
+    font-size: 1.5rem;
+  }
+
+  .productsGrid {
+    grid-template-columns: 1fr; /* Une seule colonne sur mobile */
+    gap: 20px;
+    max-height: none; /* Supprime la limite de hauteur */
+    overflow-y: visible;
+    padding-right: 0;
+  }
+
+  .productCard {
+    border-radius: 12px;
+    max-width: 100%;
+  }
+
+  .productImageContainer {
+    height: 220px;
+  }
+
+  .productBadge {
+    top: 10px;
+    left: 10px;
+    padding: 6px 12px;
+    font-size: 0.75rem;
+  }
+
+  .productInfo {
+    padding: 15px;
+  }
+
+  .productName {
+    font-size: 1rem;
+    margin-bottom: 8px;
+  }
+
+  .productRating {
+    gap: 4px;
+    margin-bottom: 12px;
+  }
+
+  .star {
+    font-size: 0.9rem;
+  }
+
+  .ratingValue {
+    font-size: 0.9rem;
+  }
+
+  .reviewsCount {
+    font-size: 0.8rem;
+  }
+
+  .productFooter {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .currentPrice {
+    font-size: 1.4rem;
+  }
+
+  .addToCart {
+    padding: 10px 15px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  .catalogueBtnWrapper {
+    margin-top: 30px;
+    padding: 0 15px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 14px 20px;
+    font-size: 1rem;
+  }
+}
+
+/* Pour les très petits écrans (iPhone SE, etc.) */
+@media screen and (max-width: 375px) {
+  
+  .sectionTitle {
+    font-size: 1.3rem;
+  }
+
+  .productImageContainer {
+    height: 200px;
+  }
+
+  .productName {
+    font-size: 0.95rem;
+  }
+
+  .currentPrice {
+    font-size: 1.2rem;
+  }
+
+  .addToCart {
+    padding: 8px 12px;
+    font-size: 0.75rem;
+  }
+}
+
+/* Pour les tablettes et écrans moyens */
+@media screen and (min-width: 429px) and (max-width: 768px) {
+  
+  .featuredProductsSection {
+    padding: 50px 20px;
+  }
+
+  .productsGrid {
+    grid-template-columns: repeat(2, 1fr); /* 2 colonnes pour tablettes */
+    gap: 25px;
+  }
+
+  .productImageContainer {
+    height: 240px;
+  }
+}
+
+/* Pour améliorer l'expérience tactile sur mobile */
+@media (hover: none) and (pointer: coarse) {
+  
+  .productCard:hover {
+    transform: none; /* Désactive l'animation hover sur tactile */
+  }
+
+  .productCard:active {
+    transform: scale(0.98); /* Animation au tap */
+    opacity: 0.9;
+  }
+
+  .addToCart:active,
+  .btn:active {
+    transform: scale(0.95);
+  }
 }
